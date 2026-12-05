@@ -248,7 +248,6 @@ Os seis pools ficam no `R_BORDA`. Os endereços `.1` a `.9` de cada rede são re
 
 O pedido DHCP de um PC é um **broadcast** e não atravessa o roteador. Por isso todas as subinterfaces têm `ip helper-address 10.10.0.1`, que transforma o broadcast em um pacote direcionado ao servidor DHCP.
 
-> **Por que DHCP no roteador?** O `show ip dhcp binding` exigido no enunciado é um comando de roteador, e o Server-PT não tem linha de comando. Colocar o DHCP no `R_BORDA` mantém o serviço centralizado e permite validá-lo com o comando pedido.
 
 ### 7.2 DNS, HTTP e FTP (no servidor `10.10.0.10`)
 
