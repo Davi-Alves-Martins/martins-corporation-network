@@ -37,7 +37,6 @@ A **Martins Corporation** é uma empresa fictícia com uma **Matriz** e uma **Fi
 
 A Matriz opera no **AS 65001** e a Filial no **AS 65002**. Dentro da Matriz o roteamento é feito por **OSPF multi-área**, e entre os dois sistemas autônomos por **eBGP**.
 
-> **Observação:** os blocos de IP, os domínios e os sistemas autônomos seguem o enunciado do trabalho. Se o bloco de IPs do seu grupo for diferente, mantenha a estrutura do plano de endereçamento e troque apenas os números.
 
 ---
 
