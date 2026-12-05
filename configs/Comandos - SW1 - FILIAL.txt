@@ -1,0 +1,28 @@
+- (config)# hostname SW1_FILIAL
+- (config)# no ip domain-lookup
+- (config)# exit
+- # wr
+-(config)#vlan 10
+-(config-vlan)#name ADM
+-(config-vlan)#exit
+-(config)#vlan 20
+-(config-vlan)#name FINANCEIRO
+-(config-vlan)#exit
+-(config)#vlan 30
+-(config-vlan)#name TI
+-(config-vlan)#exit
+-(config)#interface f0/1
+-(config-if)#switchport access vlan 30
+-(config-if)#switchport mode access
+-(config-if)#exit
+-(config)#interface f0/2
+-(config-if)#switchport access vlan 10
+-(config-if)#switchport mode access
+-(config-if)#exit
+-(config)#interface f0/3
+-(config-if)#switchport access vlan 20
+-(config-if)#switchport mode access
+-(config-if)#exit
+-(config)#interface range f0/4 - 24
+-(config-if)#shutdown
+-(config-if)#exit

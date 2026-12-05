@@ -1,0 +1,27 @@
+Física/Interface
+- show ip interface brief
+*Rodar: R_CORE ; R_BORDA ; R_FILIAL
+
+VLANs
+- show vlan brief ; - show interfaces trunk
+*Rodar: 3 Switches
+
+OSPF
+- show ip ospf neighbor ; - show ip route ospf
+*Rodar: R_CORE ; R_BORDA
+
+BGP
+- show ip bgp ; - show ip bgp summary ; - show ip route bgp
+*Rodar: R_BORDA ; R_FILIAL
+
+DHCP
+- show ip dhcp binding
+*Rodar: R_BORDA
+
+DNS
+- nslookup intranet.martins.local
+*Rodar: PC
+
+Caminho
+- tracert martins.local (ou o ip)
+*Rodar: PC
